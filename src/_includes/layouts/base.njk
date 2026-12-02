@@ -24,6 +24,7 @@
     <link rel="manifest" href="{{ '/manifest.webmanifest' | url }}">
     <link rel="describedby" href="{{ '/llms.txt' | url }}">
     <link rel="stylesheet" href="{{ '/assets/css/styles.css' | url }}">
+    {% if extraCss %}<link rel="stylesheet" href="{{ extraCss | url }}">{% endif %}
     {% if site.origin %}
       <script type="application/ld+json">{{ site.localBusinessSchema | safe }}</script>
       <script type="application/ld+json">{{ site.webSiteSchema | safe }}</script>

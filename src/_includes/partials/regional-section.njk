@@ -1,0 +1,138 @@
+<section class="section regional-directory-cplus" id="regioes-atendidas" aria-labelledby="home-regions-title">
+  <div class="container">
+    <div class="section-intro-row cplus-intro-row">
+      <div class="section-heading">
+        <p class="eyebrow">Joinville e Araquari · Santa Catarina</p>
+        <h2 id="home-regions-title">Pegue e Monte em Joinville e Araquari</h2>
+        <p>Retirada combinada no Paranaguamirim (Joinville), devolução em até 24h e consulta de entrega ou Mini Festa na Mesa para sua data.</p>
+      </div>
+      <a class="text-link cplus-top-link" href="{{ '/regioes-atendidas/' | url }}">Ver regiões atendidas <span aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="cplus-strip">
+      <div class="cplus-pickup-panel">
+        <p class="eyebrow">Retirada combinada · Joinville e Araquari</p>
+        <h3>Retirada no Paranaguamirim</h3>
+        <p>Retirada combinada no Paranaguamirim e devolução em até 24h. Atendimento para moradores de Joinville e Araquari, com entrega sob consulta.</p>
+        <div class="cplus-pickup-links">
+          <a class="text-link cplus-inline-cta" href="{{ regionalDirectory.pickupNeighborhood.path | url }}">Conhecer o ponto de retirada <span aria-hidden="true">→</span></a>
+          <div class="cplus-city-shortcuts" aria-label="Páginas principais por cidade">
+            <a class="cplus-city-chip" href="{{ regionalDirectory.joinvilleCity.path | url }}">Ver regiões de Joinville →</a>
+            <a class="cplus-city-chip" href="{{ regionalDirectory.araquariCity.path | url }}">Ver regiões de Araquari →</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="cplus-cta-panel" aria-label="Consulta de disponibilidade">
+        <p class="eyebrow">Disponibilidade e reserva</p>
+        <h3>Consulte tema, data e logística</h3>
+        <p class="cplus-cta-note">Confirme disponibilidade do tema e retirada ou entrega para sua festa.</p>
+        <a class="button cplus-wa-button" href="{{ site.whatsappLink('Olá, Lela! Vi as regiões atendidas e quero consultar a disponibilidade para minha festa.\n\nCidade/bairro:\nData da festa:\nTema:\nRetirada no Paranaguamirim ou entrega:') }}" data-analytics-placement="home_regional_cta" target="_blank" rel="noopener">Consultar disponibilidade pelo WhatsApp <span aria-hidden="true">↗</span></a>
+        <div class="cplus-commercial-links">
+          <a class="text-link" href="{{ '/pegue-e-monte/' | url }}">Pegue e Monte</a>
+          <a class="text-link" href="{{ '/portfolio/' | url }}">Catálogo</a>
+          <a class="text-link" href="{{ '/como-funciona/' | url }}">Como funciona</a>
+          <a class="text-link" href="{{ '/contato/' | url }}">Contato</a>
+        </div>
+      </aside>
+    </div>
+
+    <div class="cplus-blocks">
+      <article class="cplus-city-block" data-region-block="joinville">
+        <div class="cplus-city-block__head">
+          <div>
+            <h3>Joinville · {{ regionalDirectory.joinvilleCount }} bairros e localidades</h3>
+            <p class="cplus-editorial-note">Consulte os bairros e localidades organizados por região (agrupamento editorial baseado no guia municipal).</p>
+          </div>
+          <a class="text-link cplus-city-guide-link" href="{{ regionalDirectory.joinvilleCity.path | url }}">Ver regiões de Joinville <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="cplus-zone-summary-grid">
+          {% for zone in regionalDirectory.joinvilleZones %}
+            <div class="cplus-zone-summary">
+              <div class="cplus-zone-summary__title">
+                <h4>{{ zone.name }}</h4>
+                <span class="cplus-count">{{ zone.count }} localidades</span>
+              </div>
+              <p class="cplus-zone-summary__places">
+                {% for place in zone.previews %}
+                  {% if place.isPickup %}<a class="cplus-pickup-inline" href="{{ place.path | url }}">Paranaguamirim <span>(Retirada)</span></a>{% else %}<span class="cplus-place">{{ place.name }}</span>{% endif %}{% if not loop.last %}<span class="cplus-sep" aria-hidden="true"> · </span>{% endif %}
+                {% endfor %}
+              </p>
+            </div>
+          {% endfor %}
+        </div>
+
+        <details class="cplus-disclosure">
+          <summary>Ver todos os {{ regionalDirectory.joinvilleCount }} bairros e localidades de Joinville</summary>
+          <div class="cplus-disclosure__body">
+            {% for zone in regionalDirectory.joinvilleZones %}
+              <div class="cplus-expanded-group">
+                <h4>{{ zone.name }} ({{ zone.count }})</h4>
+                <ul class="cplus-directory-grid">
+                  {% for place in zone.places %}
+                    <li>
+                      {% if place.isPickup %}
+                        <a class="cplus-pickup-textlink" href="{{ place.path | url }}">{{ place.name }} <span>(Retirada)</span></a>
+                      {% else %}
+                        <span class="cplus-place">{{ place.name }}</span>
+                      {% endif %}
+                    </li>
+                  {% endfor %}
+                </ul>
+              </div>
+            {% endfor %}
+          </div>
+        </details>
+      </article>
+
+      <article class="cplus-city-block" data-region-block="araquari">
+        <div class="cplus-city-block__head">
+          <div>
+            <h3>Araquari · bairros, localidades e distrito</h3>
+            <p class="cplus-editorial-note">Atendimento com retirada combinada no Paranaguamirim (Joinville) e entrega sob consulta.</p>
+          </div>
+          <a class="text-link cplus-city-guide-link" href="{{ regionalDirectory.araquariCity.path | url }}">Ver regiões de Araquari <span aria-hidden="true">→</span></a>
+        </div>
+
+        <p class="cplus-araquari-highlights">
+          <strong>Bairros e regiões atendidos:</strong>
+          {% for item in regionalDirectory.araquariHighlights %}
+            <span class="cplus-place">{{ item.name }}{% if item.kindLabel %} ({{ item.kindLabel }}){% endif %}</span>{% if not loop.last %}<span class="cplus-sep" aria-hidden="true"> · </span>{% endif %}
+          {% endfor %}
+        </p>
+
+        <details class="cplus-disclosure">
+          <summary>Ver bairros, localidades e distrito de Araquari</summary>
+          <div class="cplus-disclosure__body">
+            <div class="cplus-expanded-group">
+              <h4>Bairros ({{ regionalDirectory.araquariBairrosCount }})</h4>
+              <ul class="cplus-directory-grid">
+                {% for place in regionalDirectory.araquariBairrosLista %}
+                  <li><span class="cplus-place">{{ place.displayName }}</span></li>
+                {% endfor %}
+              </ul>
+            </div>
+
+            <div class="cplus-expanded-group">
+              <h4>Distrito e localidades</h4>
+              <ul class="cplus-directory-grid">
+                {% for place in regionalDirectory.araquariDistrito %}
+                  <li><span class="cplus-place">{{ place.name }} ({{ place.kindLabel }})</span></li>
+                {% endfor %}
+                {% for place in regionalDirectory.araquariLocalidades %}
+                  <li><span class="cplus-place">{{ place.name }} ({{ place.kindLabel }})</span></li>
+                {% endfor %}
+              </ul>
+            </div>
+
+            <div class="cplus-footnotes">
+              <p>*Guamiranga consta em guia turístico municipal; confirme limites territoriais e atendimento no WhatsApp.</p>
+              <p>Referências municipais em verificação territorial (como Jacu) não constam como cobertura comercial confirmada — consulte atendimento no WhatsApp.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+    </div>
+  </div>
+</section>
