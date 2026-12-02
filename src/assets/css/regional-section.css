@@ -209,18 +209,23 @@
 .cplus-pickup-inline,
 .cplus-pickup-textlink {
   display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
+  align-content: center;
+  column-gap: .25rem;
+  row-gap: 0;
+  max-width: 100%;
   min-height: 44px;
   padding: 0 .15rem;
   color: var(--purple-700);
   font-weight: 700;
+  line-height: 1.25;
   text-decoration: underline;
   text-underline-offset: .18em;
 }
 
 .cplus-pickup-inline span,
 .cplus-pickup-textlink span {
-  margin-left: .25rem;
   color: var(--purple-800);
   font-size: .8rem;
 }
