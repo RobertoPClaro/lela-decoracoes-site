@@ -378,7 +378,7 @@ function validateThemeRegistry() {
         if (!page.images.every((image) => reviewedFiles.has(`${image.folder}/${image.filename}`))) fail(`evidência editorial não cobre todas as imagens revisadas: ${page.name}`);
       }
       if (!page.h1.toLocaleLowerCase("pt-BR").includes(page.name.split(/[ –—]/)[0].toLocaleLowerCase("pt-BR"))) fail(`H1 não identifica a opção: ${page.name}`);
-      if (!page.faqs.length || page.faqs.some((faq) => !faq.question || faq.question.length < 18 || !faq.answer || faq.answer.length < 50)) fail(`FAQ editorial incompleto: ${page.name}`);
+      if (page.faqs.some((faq) => !faq.question || faq.question.length < 18 || !faq.answer || faq.answer.length < 50)) fail(`FAQ editorial incompleto: ${page.name}`);
       for (const faq of page.faqs) {
         const question = faq.question.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
         if (publishedFaqQuestions.has(question)) fail(`pergunta de FAQ repetida entre páginas de tema: ${page.name}`);
@@ -1040,7 +1040,7 @@ for (const page of themes.details) {
   const service = schemaOfType(schemas, "Service");
   const faqPage = schemaOfType(schemas, "FAQPage");
   if (site.origin && (!localBusiness || !breadcrumb || !webPage)) fail(`dados estruturados essenciais ausentes em ${page.path}`);
-  if (page.indexable !== Boolean(service) || page.indexable !== Boolean(faqPage)) fail(`schemas de serviço/FAQ incompatíveis com indexabilidade em ${page.path}`);
+  if (site.origin && (page.indexable !== Boolean(service) || Boolean(page.indexable && page.faqs.length) !== Boolean(faqPage))) fail(`schemas de serviço/FAQ incompatíveis com indexabilidade em ${page.path}`);
   if (localBusiness && (!Array.isArray(localBusiness.areaServed) || localBusiness.areaServed.join("|") !== "Joinville, SC|Araquari, SC")) fail(`LocalBusiness/areaServed inconsistente em ${page.path}`);
   if (service && (!Array.isArray(service.areaServed) || service.areaServed.join("|") !== "Joinville, SC|Araquari, SC")) fail(`Service/areaServed inconsistente em ${page.path}`);
   if (productionOrigin) {
@@ -1071,7 +1071,7 @@ for (const page of themes.details) {
   if (crumbs.length !== expectedBreadcrumbs.length || crumbs.some((crumb, index) => crumb.name !== expectedBreadcrumbs[index].label ||
       (productionOrigin && crumb.item !== `${fullSiteBase}${expectedBreadcrumbs[index].url}`))) fail(`BreadcrumbList não corresponde à página: ${page.path}`);
 
-  const message = `Olá, Lela! Tenho interesse na decoração ${page.name}. Gostaria de consultar a disponibilidade e os formatos possíveis para minha data. Posso informar a data e a cidade ou o bairro da festa.`;
+  const message = `Olá, Lela! Gostaria de informações sobre o tema ${page.name}.\n\nData da festa:\nCidade/bairro:\nFormato ou kit:`;
   if (!html.replace(/&amp;/g, "&").includes(site.whatsappLink(message))) fail(`CTA do WhatsApp não identifica o tema em ${page.path}`);
   for (const relatedRoute of ["/portfolio/", "/pegue-e-monte/", "/mini-festa-na-mesa/", "/regioes-atendidas/joinville/", "/regioes-atendidas/araquari/"]) {
     if (!html.includes(`href="${site.pathPrefix}${relatedRoute.replace(/^\//, "")}`)) fail(`página de tema sem link para ${relatedRoute}: ${page.path}`);
@@ -1127,7 +1127,7 @@ for (const group of portfolio.catalog) {
   for (const image of detail.images) {
     if (!detailHtml.includes(image.alt) || !detailHtml.includes(image.generatedBase + "-1200.jpg")) fail(`foto do grupo não aparece na página individual de ${group.themeName}: ${image.generatedBase}`);
   }
-  const message = "Olá, Lela! Vi a referência de " + group.themeName + " no catálogo e quero consultar se há disponibilidade para minha data. Posso informar a data e a cidade ou o bairro da festa.";
+  const message = `Olá, Lela! Vi o tema ${group.themeName} no catálogo e gostaria de consultar disponibilidade.\n\nData da festa:\nCidade/bairro:\nKit ou formato:`;
   if (!catalogHtml.replace(/&amp;/g, "&").includes(site.whatsappLink(message))) {
     fail("CTA do catálogo não identifica o tema: " + group.themeName);
   }

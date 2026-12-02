@@ -4,47 +4,57 @@ eleventyExcludeFromCollections: true
 ---
 {% set base = site.baseUrl or '' %}# Lela Decorações
 
-> Lela Decorações oferece decoração de festas em Joinville e Araquari, Santa Catarina, com Pegue e Monte e Mini Festa na Mesa.
+> Lela Decorações oferece locação de decoração de festas em Joinville e Araquari, Santa Catarina, com foco em Pegue e Monte e Mini Festa na Mesa.
 
-Lela Decorações foi criada por Letícia. O site apresenta serviços, temas reais do acervo, exemplos de kits montados, processo de reserva e formas de contato. Os detalhes de disponibilidade, composição, valores e condições devem ser confirmados diretamente com a empresa.
+## Identidade empresarial e contato
 
-## Páginas principais
-
-- [Início]({{ base }}/): visão geral da empresa, serviços, temas e contato.
-- [Serviços]({{ base }}/servicos/): Pegue e Monte, Mini Festa na Mesa e variações de porte.
-- [Pegue e Monte]({{ base }}/pegue-e-monte/): escolha, retirada, montagem e devolução do kit.
-- [Mini Festa na Mesa]({{ base }}/mini-festa-na-mesa/): proposta compacta para celebrações menores.
-- [Festas infantis]({{ base }}/festas-infantis/): temas infantis e referências do acervo.
-- [Chá de bebê]({{ base }}/cha-de-bebe/): referências para celebrações de chegada do bebê.
-- [Chá revelação]({{ base }}/cha-revelacao/): referências para chá revelação.
-- [Catálogo de Decorações]({{ base }}/portfolio/): opções agrupadas por tema, com pesquisa, categorias e exemplos de montagem.
-- [Páginas detalhadas de temas]({{ base }}/temas/): referências selecionadas com informações próprias e consulta de disponibilidade.
-{% for theme in themes.published %}- [{{ theme.name }}]({{ base }}{{ theme.path }}): imagens do acervo e informações para consultar o tema {{ theme.name }}.
-{% endfor %}
-- [Como funciona]({{ base }}/como-funciona/): passo a passo, retirada, montagem, devolução e reserva.
-- [Sobre a Lela]({{ base }}/sobre/): história e proposta da empresa.
-- [Dúvidas]({{ base }}/duvidas/): respostas sobre kits, pagamento, cancelamento e logística.
-- [Contato]({{ base }}/contato/): WhatsApp, Instagram, endereço e pré-orçamento.
-- [Regiões atendidas]({{ base }}/regioes-atendidas/): cidades atendidas, retirada e consulta de logística.
-- [Joinville]({{ base }}/regioes-atendidas/joinville/): serviços e informações do endereço de retirada no Paranaguamirim.
-- [Araquari]({{ base }}/regioes-atendidas/araquari/): serviços e orientação para confirmar a logística por endereço.
-- [Retirada no Paranaguamirim]({{ base }}/regioes-atendidas/joinville/paranaguamirim/): endereço informado para retirada do Pegue e Monte.
-
-## Informações confirmadas no site
-
+- Empresa: Lela Decorações, criada por Letícia.
 - Atendimento: Joinville e Araquari, SC.
-- WhatsApp: {{ site.phoneDisplay }}.
+- WhatsApp: {{ site.phoneDisplay }} — [Conversar pelo WhatsApp]({{ site.whatsappLink() }}).
 - Instagram oficial: [@letticia_moreira]({{ site.instagramUrl }}).
 - Endereço informado para retirada: {{ site.address.display }}.
-- Atendimento informado: {{ site.facts.serviceHours }}.
-- Moradores de todos os bairros de Joinville e Araquari podem contratar o Pegue e Monte com retirada e devolução no Paranaguamirim, em Joinville.
-- A entrega depende da disponibilidade da Lela para a data e o endereço informados. Consulte também eventuais taxas; isso não altera a opção de retirada.
-- A presença de um tema no catálogo não garante sua disponibilidade para uma data específica.
-- No Pegue e Monte, a devolução deve ocorrer em até 24 horas, com local e contagem do prazo combinados com a Lela no Paranaguamirim; caso precise de mais tempo, solicite com antecedência.
+- Horário informado para atendimento: {{ site.facts.serviceHours }}.
 - Para consultar disponibilidade e orçamento pelo WhatsApp, informe a data da festa, a cidade ou o bairro, o tema desejado e o serviço de interesse.
-- As regras de retirada, entrega e montagem do Pegue e Monte não devem ser aplicadas automaticamente à Mini Festa na Mesa; confirme as condições desse serviço no atendimento.
 
-## Contato
+## Serviços e formatos
 
-- [Conversar pelo WhatsApp]({{ site.whatsappLink() }}): consultar disponibilidade, tema, porte, valores e condições.
-- [Instagram oficial]({{ site.instagramUrl }}): referências e publicações da empresa.
+- [Serviços]({{ base }}/servicos/): visão geral do Pegue e Monte e da Mini Festa na Mesa.
+- [Pegue e Monte]({{ base }}/pegue-e-monte/): formato em que você escolhe tema e porte, retira o kit no Paranaguamirim (ou consulta disponibilidade e eventual taxa de entrega), monta no seu espaço com orientações e devolve em até 24 horas.
+  - Kit Minimalista: painel temático de 50 × 50 cm, balões e outros elementos decorativos.
+  - Kit Grande: painéis de 1,50 × 1,50 m, cilindros P, M e G e outros elementos decorativos.
+- [Mini Festa na Mesa]({{ base }}/mini-festa-na-mesa/): proposta compacta para só um bolinho, mesversário e celebrações íntimas; composição, cobertura e logística confirmadas no atendimento.
+
+## Cobertura confirmada e logística
+
+- Moradores de todos os bairros de [Joinville]({{ base }}/regioes-atendidas/joinville/) e [Araquari]({{ base }}/regioes-atendidas/araquari/) podem contratar o Pegue e Monte com retirada e devolução no [Paranaguamirim, em Joinville]({{ base }}/regioes-atendidas/joinville/paranaguamirim/).
+- A entrega depende da disponibilidade da Lela para a data e o endereço informados; consulte também eventuais taxas. Isso não altera a opção de retirada.
+- A presença de um tema no catálogo não garante disponibilidade para uma data específica nem define lista fixa de peças; confirme a composição antes da reserva.
+- As regras de retirada, entrega e montagem do Pegue e Monte não devem ser aplicadas automaticamente à Mini Festa na Mesa.
+
+## Como funciona e regras comerciais públicas
+
+- [Como funciona]({{ base }}/como-funciona/): passo a passo da escolha do tema à devolução.
+- Reserva: confirmada mediante entrada de 50% do valor.
+- Prazo de devolução no Pegue e Monte: em até 24 horas (com local e contagem combinados com a Lela no Paranaguamirim; caso precise de mais tempo, solicite com antecedência).
+- Atraso após o prazo: cobrança de taxa diária de 30% do valor total da festa.
+- Formas de pagamento no Pegue e Monte: Pix, dinheiro ou cartão de crédito (taxa da maquininha por conta do cliente, conforme a operadora).
+- Cancelamento no Pegue e Monte: a entrada de 50% não é reembolsável e pode ficar como crédito por até 3 meses para nova reserva, sujeito à disponibilidade.
+- Cuidados: em caso de perda, avaria ou dano de peça do kit, é cobrado o valor do item.
+
+## Dúvidas, contato e catálogo
+
+- [Início]({{ base }}/): visão geral da empresa, serviços, destaques e contato.
+- [Dúvidas]({{ base }}/duvidas/): respostas sobre kits, reserva, pagamento, cancelamento, logística e comparativo Pegue e Monte.
+- [Contato]({{ base }}/contato/): WhatsApp, Instagram, endereço e formulário de pré-orçamento.
+- [Sobre a Lela]({{ base }}/sobre/): história e proposta da empresa.
+- [Regiões atendidas]({{ base }}/regioes-atendidas/): informações por cidade e retirada no Paranaguamirim.
+- [Catálogo de Decorações]({{ base }}/portfolio/): catálogo com 76 grupos de temas, busca, categorias e exemplos de montagem.
+- [Festas infantis]({{ base }}/festas-infantis/): seleção de temas infantis e aniversários.
+- [Chá de bebê]({{ base }}/cha-de-bebe/): referências para chegada do bebê.
+- [Chá revelação]({{ base }}/cha-revelacao/): referências neutras e orientação sobre sigilo.
+- [Páginas detalhadas de temas]({{ base }}/temas/): índice editorial por categoria.
+
+## Lista de páginas individuais de temas
+
+{% for theme in themes.published %}- [{{ theme.name }}]({{ base }}{{ theme.path }}): referência visual e consulta de disponibilidade do tema {{ theme.name }}.
+{% endfor %}

@@ -64,7 +64,7 @@
         document.querySelectorAll("[data-theme-context-whatsapp]").forEach((link) => {
           const themeName = link.dataset.themeName || "decoração escolhida";
           const request = service ? `${serviceLabel} ${locationLabel}` : `uma festa ${locationLabel}`;
-          const message = `Olá, Lela! Estou procurando uma decoração ${themeName} para ${request}. Gostaria de consultar a disponibilidade e as condições de retirada ou eventual entrega.`;
+          const message = `Olá, Lela! Gostaria de informações sobre o tema ${themeName} para ${request}.\n\nData da festa:\nFormato ou kit:`;
           const url = new URL(link.href);
           url.searchParams.set("text", message);
           link.href = url.toString();
@@ -73,7 +73,7 @@
           const url = new URL(trigger.dataset.lightboxWhatsapp);
           const themeName = trigger.dataset.themeName || "decoração escolhida";
           const request = service ? `${serviceLabel} ${locationLabel}` : `uma festa ${locationLabel}`;
-          const message = `Olá, Lela! Estou procurando uma decoração ${themeName} para ${request}. Gostaria de consultar a disponibilidade e as condições de retirada ou eventual entrega.`;
+          const message = `Olá, Lela! Gostaria de informações sobre o tema ${themeName} para ${request}.\n\nData da festa:\nFormato ou kit:`;
           url.searchParams.set("text", message);
           trigger.dataset.lightboxWhatsapp = url.toString();
         });
@@ -297,6 +297,25 @@
 
   const whatsappForm = document.querySelector("[data-whatsapp-form]");
   if (whatsappForm) {
+    const interestSelect = whatsappForm.querySelector('[name="interest"]');
+    const pegueFields = whatsappForm.querySelector("[data-pegue-monte-fields]");
+    const kitSizeSelect = whatsappForm.querySelector('[name="kitSize"]');
+    const logisticsSelect = whatsappForm.querySelector('[name="logistics"]');
+
+    const syncPegueFields = () => {
+      if (!pegueFields) return;
+      const isPegue = interestSelect?.value === "Pegue e Monte";
+      pegueFields.hidden = !isPegue;
+      [kitSizeSelect, logisticsSelect].forEach((field) => {
+        if (!field) return;
+        field.disabled = !isPegue;
+        if (!isPegue) field.value = "";
+      });
+    };
+
+    syncPegueFields();
+    interestSelect?.addEventListener("change", syncPegueFields);
+
     whatsappForm.addEventListener("submit", (event) => {
       event.preventDefault();
       const data = new FormData(whatsappForm);
@@ -306,8 +325,20 @@
       const interest = data.get("interest") || "ainda não sei";
       const message = data.get("message") || "sem observações";
       const phone = whatsappForm.dataset.phone;
-      const text = `Olá, Lela! Meu nome é ${name}. Quero consultar a disponibilidade.\n\nData: ${date}\nCidade/bairro: ${city}\nInteresse: ${interest}\nDetalhes: ${message}`;
-      window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+      const lines = [
+        `Olá, Lela! Meu nome é ${name}. Gostaria de consultar a disponibilidade.`,
+        "",
+        `Data: ${date}`,
+        `Cidade/bairro: ${city}`,
+        `Interesse: ${interest}`
+      ];
+      if (interest === "Pegue e Monte") {
+        const kitSize = data.get("kitSize") || "Ainda não sei";
+        const logistics = data.get("logistics") || "Ainda não sei";
+        lines.push(`Kit de interesse: ${kitSize}`, `Logística: ${logistics}`);
+      }
+      lines.push(`Detalhes: ${message}`);
+      window.open(`https://wa.me/${phone}?text=${encodeURIComponent(lines.join("\n"))}`, "_blank", "noopener");
     });
   }
 })();
