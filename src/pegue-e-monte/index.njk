@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 title: "Aluguel de Pegue e Monte em Joinville e Araquari | Lela"
-description: "Aluguel de kits Pegue e Monte em Joinville e Araquari: escolha o tema, consulte a data, retire no Paranaguamirim, monte sua festa com orientação e devolva em até 24h."
+description: "Aluguel de kits Pegue e Monte em Joinville e Araquari: escolha o tema, consulte a data, retire no Paranaguamirim e devolva em até 24h."
 permalink: /pegue-e-monte/
 schemaServiceName: "Pegue e Monte"
 schemaServiceDescription: "Pegue e Monte para moradores de Joinville e Araquari, com retirada e devolução no Paranaguamirim. Entrega depende da disponibilidade para data e endereço."
@@ -38,14 +38,14 @@ breadcrumbs:
         <li>Receba orientações de cuidado e montagem.</li>
         <li>Retirada e devolução no Paranaguamirim estão disponíveis; entrega depende da disponibilidade para a data e o endereço.</li>
       </ul>
-      <div style="margin-top:1.6rem"><a class="button" href="{{ site.whatsappLink('Olá, Lela! Quero consultar um kit Pegue e Monte.') }}" data-analytics-placement="service_cta" target="_blank" rel="noopener">Consultar meu kit <span aria-hidden="true">↗</span></a></div>
+      <div style="margin-top:1.6rem"><a class="button" href="{{ site.whatsappLink('Olá, Lela! Gostaria de informações sobre um kit Pegue e Monte.\n\nData da festa:\nCidade/bairro:\nTema:\nKit de interesse:') }}" data-analytics-placement="service_cta" target="_blank" rel="noopener">Consultar meu kit <span aria-hidden="true">↗</span></a></div>
     </div>
   </div>
 </section>
 
 <section class="section section--tight">
   <div class="container">
-    <p>Já escolheu um tema? <a class="text-link" href="{{ '/portfolio/' | url }}">Pesquise no catálogo completo <span aria-hidden="true">→</span></a> · Veja detalhes de atendimento em <a class="text-link" href="{{ '/regioes-atendidas/joinville/' | url }}">Joinville</a>, <a class="text-link" href="{{ '/regioes-atendidas/araquari/' | url }}">Araquari</a> e <a class="text-link" href="{{ '/regioes-atendidas/joinville/paranaguamirim/' | url }}">retirada no Paranaguamirim</a>.</p>
+    <p>Já escolheu um tema? <a class="text-link" href="{{ '/portfolio/' | url }}">Pesquise no catálogo completo <span aria-hidden="true">→</span></a> · Veja seleções para <a class="text-link" href="{{ '/festas-infantis/' | url }}">festas infantis</a>, <a class="text-link" href="{{ '/cha-de-bebe/' | url }}">chá de bebê</a> e <a class="text-link" href="{{ '/cha-revelacao/' | url }}">chá revelação</a> ou detalhes em <a class="text-link" href="{{ '/regioes-atendidas/joinville/' | url }}">Joinville</a>, <a class="text-link" href="{{ '/regioes-atendidas/araquari/' | url }}">Araquari</a> e <a class="text-link" href="{{ '/regioes-atendidas/joinville/paranaguamirim/' | url }}">retirada no Paranaguamirim</a>.</p>
   </div>
 </section>
 
@@ -83,6 +83,46 @@ breadcrumbs:
   </div>
 </section>
 
+<section class="section section--lilac">
+  <div class="container">
+    {% set eyebrow = "Comparativo objetivo" %}{% set heading = "Pegue e Monte ou decoração montada por profissionais?" %}{% set copy = "Entenda o que é o Pegue e Monte, como ele se compara à contratação de uma equipe montando no local e o que confirmar antes de reservar." %}{% include "partials/section-heading.njk" %}
+    <div class="aeo-table-wrap">
+      <table class="aeo-table">
+        <thead>
+          <tr>
+            <th scope="col">Critério</th>
+            <th scope="col">Locação Pegue e Monte (Lela Decorações)</th>
+            <th scope="col">Decoração montada por profissionais no local</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Como funciona</th>
+            <td>Você escolhe tema e porte, combina a retirada no Paranaguamirim (ou consulta disponibilidade de entrega), monta no seu espaço com orientações e devolve em até 24 horas.</td>
+            <td>Uma equipe contratada para esse formato desloca, instala e recolhe a estrutura no endereço do evento (serviço tradicional não ofertado no Pegue e Monte da Lela).</td>
+          </tr>
+          <tr>
+            <th scope="row">Transporte e montagem</th>
+            <td>Responsabilidade de quem contrata, com encaixe simples e instruções da Lela.</td>
+            <td>Realizados pela equipe contratada no local da festa.</td>
+          </tr>
+          <tr>
+            <th scope="row">Quando faz sentido</th>
+            <td>Quando você quer flexibilidade de horário para montar, bom custo-benefício e cenário pronto em casa, apartamento, salão ou restaurante.</td>
+            <td>Quando o evento exige estruturas de grande porte ou equipe dedicada no salão.</td>
+          </tr>
+          <tr>
+            <th scope="row">O que confirmar antes</th>
+            <td>Disponibilidade do tema na data, lista exata de itens do kit (Minimalista 50 × 50 cm ou Grande 1,50 × 1,50 m + cilindros P/M/G), espaço no veículo, entrada de 50% e prazo de 24h.</td>
+            <td>Escopo de montagem, desmontagem, deslocamento, horários do salão e itens inclusos em contrato.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:1.1rem;color:var(--muted)">Para celebrações bem compactas em que você queira consultar outra proposta além do Pegue e Monte, conheça também a <a class="text-link" href="{{ '/mini-festa-na-mesa/' | url }}">Mini Festa na Mesa <span aria-hidden="true">→</span></a>.</p>
+  </div>
+</section>
+
 <section class="section">
   <div class="container faq-page__content">
     {% set eyebrow = "Perguntas frequentes" %}{% set heading = "Dúvidas práticas sobre o Pegue e Monte." %}{% set copy = "Respostas objetivas sobre retirada, devolução, portes de kit e reserva." %}{% include "partials/section-heading.njk" %}
@@ -93,4 +133,4 @@ breadcrumbs:
 
 <section class="section section--tight section--lilac"><div class="container"><p class="provisional-note">Antes de reservar, consulte no contrato as regras de cuidado, atraso, danos, cancelamento, pagamento e logística.</p>{% include "partials/regions-note.njk" %}</div></section>
 
-{% set message = "Olá, Lela! Quero consultar o Pegue e Monte. Posso informar a data, o tema e a cidade ou o bairro da festa. Pretendo retirar no Paranaguamirim ou consultar a possibilidade de entrega para meu endereço." %}{% set label = "Consultar um Pegue e Monte" %}{% include "partials/whatsapp-cta.njk" %}
+{% set message = "Olá, Lela! Gostaria de informações sobre o Pegue e Monte.\n\nData da festa:\nCidade/bairro:\nTema:\nKit de interesse:" %}{% set label = "Consultar um Pegue e Monte" %}{% include "partials/whatsapp-cta.njk" %}

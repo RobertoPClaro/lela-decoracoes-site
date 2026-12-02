@@ -141,10 +141,10 @@ const pageDefinitions = [
   },
   {
     slug: "guerreiras-do-k-pop-huntr-x", name: "Guerreiras do K-Pop – HUNTR/X",
-    title: "Guerreiras do K-Pop HUNTR/X em Joinville e Araquari | Lela Decorações",
-    description: "Veja duas referências visuais de Guerreiras do K-Pop associadas a HUNTR/X. Consulte disponibilidade e formato para Joinville ou Araquari.",
-    h1: "Referências de festa com Guerreiras do K-Pop",
-    intro: "Duas artes do acervo mostram o trio HUNTR/X em composições coloridas. Compare os estilos e conte à Lela qual chamou sua atenção ao consultar uma decoração para a data da festa.",
+    title: "Guerreiras do K-Pop Pegue e Monte em Joinville | Lela",
+    description: "Veja duas artes de Guerreiras do K-Pop HUNTR/X no acervo e consulte Pegue e Monte em Joinville e Araquari ou Mini Festa na Mesa.",
+    h1: "Decoração Guerreiras do K-Pop Pegue e Monte",
+    intro: "Duas artes do acervo apresentam o trio HUNTR/X de Guerreiras do K-Pop em composições coloridas. Compare os estilos visuais e consulte disponibilidade no Pegue e Monte em Joinville e Araquari para a data da sua festa.",
     galleryTitle: "Duas referências do trio HUNTR/X",
     galleryText: "As artes apresentam o mesmo grupo de personagens em enquadramentos e paletas distintas. A página identifica as imagens do acervo; não declara parceria, licença ou vínculo oficial com titulares de marcas.",
     related: ["Tropa dos Rosa", "Barbie", "Apaixonada por Dorama"],
@@ -250,36 +250,36 @@ const pageDefinitions = [
   },
   {
     slug: "barbie", name: "Barbie",
-    title: "Decoração Barbie em Joinville e Araquari | Lela Decorações",
-    description: "Conheça a referência Barbie do acervo e consulte cores, formato e disponibilidade para sua comemoração em Joinville ou Araquari.",
-    h1: "Decoração Barbie para aniversário e comemoração",
-    intro: "A referência Barbie pode inspirar uma festa com identidade própria: a Mattel apresenta a personagem em diferentes profissões e possibilidades criativas. Confira a imagem disponível no acervo e consulte a Lela sobre a decoração e o formato para a sua data.",
+    title: "Decoração Barbie Pegue e Monte em Joinville | Lela",
+    description: "Decoração Barbie no Pegue e Monte em Joinville e Araquari, com retirada no Paranaguamirim e opção de Mini Festa na Mesa. Consulte sua data.",
+    h1: "Decoração Barbie Pegue e Monte para sua festa",
+    intro: "A referência Barbie reúne estilo pink e criativo para aniversários infantis e comemorações temáticas. Veja a arte de painel do acervo e consulte disponibilidade no Pegue e Monte em Joinville e Araquari ou na Mini Festa na Mesa.",
     galleryTitle: "Referência de painel Barbie",
-    galleryText: "A fotografia permite conferir a arte cadastrada com o tema Barbie. Cores, peças e composição de uma reserva não são definidos pela imagem e precisam ser confirmados diretamente com a Lela.",
+    galleryText: "A fotografia permite conferir a arte cadastrada com o tema Barbie. Cores, peças e composição são confirmadas com a Lela para a sua data.",
     related: ["Minnie Mouse", "Princesas Disney", "Unicórnio Floral"],
     images: [{ file: "Tema Menina/tema-barbie-01.jpeg", alt: "Painel de referência Barbie no catálogo de decorações da Lela.", caption: "Referência de painel" }],
     faqs: [{ question: "A decoração Barbie pode ser reservada em qualquer formato?", answer: "A foto não informa quais formatos estão disponíveis. Consulte a Lela com a data e a cidade da festa para verificar se o tema pode ser reservado como Pegue e Monte ou Mini Festa na Mesa." }]
   },
   {
     slug: "minecraft", name: "Minecraft",
-    title: "Decoração Minecraft em Joinville e Araquari | Lela Decorações",
-    description: "Veja a referência Minecraft e consulte uma opção de decoração para aniversário em Joinville ou Araquari, conforme a data e o formato disponível.",
-    h1: "Decoração Minecraft para aniversário",
-    intro: "Minecraft é um jogo de exploração e construção em um universo formado por blocos. Essa linguagem visual permite imaginar uma comemoração inspirada em cenários pixelados; veja a referência do acervo e consulte o que pode ser reservado para sua data.",
+    title: "Pegue e Monte Minecraft em Joinville | Lela",
+    description: "Decoração Minecraft no Pegue e Monte em Joinville e Araquari, com retirada no Paranaguamirim e opção de Mini Festa na Mesa. Consulte a data.",
+    h1: "Decoração Minecraft Pegue e Monte para aniversário",
+    intro: "O universo de blocos do Minecraft inspira cenários geométricos e vibrantes para festas infantis. Veja a referência de painel disponível e consulte o Pegue e Monte em Joinville e Araquari ou a Mini Festa na Mesa pelo WhatsApp.",
     galleryTitle: "Referência de painel Minecraft",
-    galleryText: "A imagem do catálogo mostra a arte de painel associada ao tema Minecraft. Ela ajuda a avaliar o estilo visual, mas não determina quais peças, dimensões ou itens compõem o serviço disponível.",
+    galleryText: "A imagem do catálogo mostra a arte de painel associada ao tema Minecraft. Peças, dimensões e formato disponível são confirmados no atendimento.",
     related: ["Super Mario", "Sonic", "Videogame / Gamer"],
     images: [{ file: "Tema Menino/tema-minecraft-01.jpeg", alt: "Painel de referência Minecraft no acervo da Lela Decorações.", caption: "Referência de painel" }],
     faqs: [{ question: "O tema Minecraft está disponível como Pegue e Monte?", answer: "A página apresenta uma referência do acervo, mas não confirma formato ou disponibilidade na data. Envie a data e a cidade pelo WhatsApp para a Lela consultar as opções." }]
   },
   {
     slug: "frozen", name: "Frozen",
-    title: "Decoração Frozen em Joinville e Araquari | Lela Decorações",
-    description: "Confira a referência Frozen do acervo e consulte disponibilidade, formato e logística para sua festa em Joinville ou Araquari.",
-    h1: "Decoração Frozen para festa",
-    intro: "Frozen apresenta as irmãs Anna e Elsa e uma história ambientada em Arendelle. A referência no acervo pode ajudar a planejar uma festa inspirada no universo de gelo; consulte a Lela sobre o formato disponível para sua data.",
+    title: "Decoração Frozen Pegue e Monte em Joinville | Lela",
+    description: "Aluguel de decoração Frozen Pegue e Monte em Joinville e Araquari, com retirada no Paranaguamirim, ou Mini Festa na Mesa sob consulta.",
+    h1: "Decoração Frozen Pegue e Monte para festa",
+    intro: "Inspirada em Anna, Elsa e no universo de Arendelle, a referência Frozen combina tons de azul e inverno para festas infantis. Confira o painel no acervo e consulte o Pegue e Monte em Joinville e Araquari para a sua data.",
     galleryTitle: "Referência de painel Frozen",
-    galleryText: "A fotografia mostra a arte de painel cadastrada com o tema Frozen. Ela não confirma peças adicionais, cores personalizadas ou a composição de uma reserva; esses detalhes dependem da consulta à Lela.",
+    galleryText: "A fotografia mostra a arte de painel cadastrada com o tema Frozen; peças adicionais e composição da reserva são confirmadas na consulta.",
     related: ["Princesas Disney", "Unicórnio Floral", "Dinossauros Baby"],
     images: [{ file: "Tema Menina/tema-frozen-01.jpeg", alt: "Painel de referência Frozen no catálogo da Lela Decorações.", caption: "Referência de painel" }],
     faqs: [{ question: "O que preciso informar para consultar Frozen?", answer: "Informe a data da comemoração e a cidade ou o endereço do evento. A Lela verifica se a referência está disponível e quais formatos e condições logísticas podem ser consultados." }]
@@ -317,22 +317,24 @@ const editorialCopy = {
 
 function definitionFromReview(name, group, review) {
   const mounted = review.imageType === "mounted";
-  const faqQuestion = review.faqQuestion === "O que aparece na referência visual deste tema?"
-    ? `O que aparece na imagem de ${name}?`
-    : review.faqQuestion;
-  const faqAnswer = review.faqAnswer || `A foto do acervo mostra ${review.visual}. Ela identifica esta arte; a Lela confirma disponibilidade, formato e composição para a data antes da reserva.`;
+  const hasCustomFaq = Boolean(
+    review.faqQuestion &&
+    review.faqQuestion !== "O que aparece na referência visual deste tema?" &&
+    review.faqAnswer
+  );
+  const faqs = hasCustomFaq ? [{ question: review.faqQuestion, answer: review.faqAnswer }] : [];
 
   return {
     title: themeTitle(name),
     description: `Tema ${name}: ${review.meta} Consulte disponibilidade em Joinville ou Araquari.`,
     h1: `${name}: decoração para sua festa`,
-    intro: `Confira a referência ${name} no catálogo da Lela. A disponibilidade e o formato precisam ser confirmados para a data da festa.`,
+    intro: `Conheça a referência ${name} no acervo da Lela. Consulte disponibilidade no Pegue e Monte em Joinville e Araquari ou na Mini Festa na Mesa para a sua data.`,
     about: review.editorial,
     use: review.selection,
     galleryTitle: `Como é a referência ${name}`,
-    galleryText: `${mounted ? "A foto mostra um exemplo de montagem" : "A foto mostra um painel de referência"} com ${review.visual}. Ela ajuda a identificar a arte, mas não confirma composição, formato ou disponibilidade para uma data.`,
+    galleryText: `${mounted ? "A foto apresenta um exemplo de montagem" : "A foto apresenta um painel de referência"} com ${review.visual}, ajudando a identificar o estilo do tema antes da consulta.`,
     related: review.related,
-    faqs: [{ question: faqQuestion, answer: faqAnswer }],
+    faqs,
     editorialDecision: review.indexDecision,
     editorialDecisionReason: review.indexationReason,
     contentReviewEvidence: {
@@ -388,6 +390,42 @@ const prioritySeoOverrides = {
     title: "Decoração Stitch Pegue e Monte em Joinville | Lela",
     description: "Veja a referência de painel Stitch azul em fundo rosa com corações no acervo da Lela e consulte disponibilidade de Pegue e Monte em Joinville e Araquari.",
     intro: "O painel Stitch combina a personagem em azul com fundo rosa e corações. Envie a data da comemoração e a cidade para consultar a disponibilidade e o formato ideal."
+  },
+  "Barbie": {
+    title: "Decoração Barbie Pegue e Monte em Joinville | Lela"
+  },
+  "Frozen": {
+    title: "Decoração Frozen Pegue e Monte em Joinville | Lela"
+  },
+  "Minecraft": {
+    title: "Pegue e Monte Minecraft em Joinville | Lela"
+  },
+  "Guerreiras do K-Pop – HUNTR/X": {
+    title: "Guerreiras do K-Pop Pegue e Monte em Joinville | Lela"
+  },
+  "Hot Wheels": {
+    title: "Pegue e Monte Hot Wheels em Joinville | Lela",
+    description: "Decoração Hot Wheels no Pegue e Monte em Joinville e Araquari: veja o painel com carros esportivos e consulte a data com retirada no Paranaguamirim.",
+    h1: "Decoração Hot Wheels Pegue e Monte para festa",
+    intro: "O painel Hot Wheels reúne carros esportivos coloridos, faixa quadriculada e o logotipo do tema. Envie a data e o bairro para consultar o Pegue e Monte em Joinville e Araquari ou a Mini Festa na Mesa."
+  },
+  "Moana": {
+    title: "Decoração Moana Pegue e Monte em Joinville | Lela",
+    description: "Decoração Moana Pegue e Monte em Joinville e Araquari: veja o painel tropical com mar azul e consulte disponibilidade com retirada no Paranaguamirim.",
+    h1: "Decoração Moana Pegue e Monte para sua festa",
+    intro: "A referência Moana destaca mar azul, folhagens tropicais e personagens em cena alegre para aniversários. Consulte disponibilidade do Pegue e Monte em Joinville e Araquari ou condições da Mini Festa na Mesa."
+  },
+  "Tardezinha": {
+    title: "Decoração Tardezinha Pegue e Monte em Joinville | Lela",
+    description: "Aluguel de decoração Tardezinha Pegue e Monte em Joinville e Araquari: painel pôr do sol com palmeiras e consulta de data no WhatsApp.",
+    h1: "Decoração Tardezinha Pegue e Monte para festa",
+    intro: "Com céu em degradê de pôr do sol e silhuetas de palmeiras, a referência Tardezinha combina com encontros descontraídos ao entardecer. Consulte o Pegue e Monte em Joinville e Araquari ou a Mini Festa na Mesa."
+  },
+  "Pool Party": {
+    title: "Decoração Pool Party Pegue e Monte em Joinville | Lela",
+    description: "Decoração Pool Party Pegue e Monte em Joinville e Araquari: painel tropical colorido para festa na piscina, com retirada no Paranaguamirim.",
+    h1: "Decoração Pool Party Pegue e Monte para festa",
+    intro: "A referência Pool Party traz letras coloridas, sol e elementos tropicais para comemorações perto da piscina ou no verão. Envie a data e a cidade para consultar o Pegue e Monte em Joinville e Araquari."
   }
 };
 
@@ -434,7 +472,7 @@ const pages = portfolio.catalog.map((group) => {
     : `As fotos do acervo estão cadastradas como “${group.themeName}” e incluem ${visualTypes}. ${visualDetails} ${imageCountSentence} Use as imagens para avaliar o estilo e consulte disponibilidade e composição para a data.`);
   const use = definition?.use || editorialCopy[group.themeName]?.use || (namePending
     ? "Antes de considerar esta referência como uma oferta, confirme o nome e a associação das imagens com a Lela. A consulta pode ser feita pelo WhatsApp nesta página."
-    : "Use as imagens para indicar à Lela a referência visual que procura. Informe a data, a cidade e o serviço desejado; a equipe confirma a disponibilidade e os itens que podem compor a opção. As fotos não definem uma composição fixa.");
+    : "Use as imagens para indicar a referência visual desejada. No atendimento pelo WhatsApp, a Lela informa os formatos e os itens disponíveis para a sua data.");
   const seoOverride = prioritySeoOverrides[group.themeName] || {};
   return {
     ...(definition || {}),
@@ -461,13 +499,13 @@ const pages = portfolio.catalog.map((group) => {
     needsAssociationConfirmation: associationPending,
     title: seoOverride.title || themeTitle(group.themeName),
     description: seoOverride.description || definition?.description || `Veja as fotos associadas a ${group.themeName} no catálogo da Lela. Consulte disponibilidade e composição para sua data em Joinville ou Araquari.`,
-    h1: definition?.h1 || `Referência de ${group.themeName} para sua comemoração`,
+    h1: seoOverride.h1 || definition?.h1 || `Referência de ${group.themeName} para sua comemoração`,
     intro: seoOverride.intro || definition?.intro || `Confira as fotos cadastradas como ${group.themeName}. ${group.hasThemeReference ? "O acervo inclui um painel de referência." : "O acervo inclui uma referência visual."}${group.hasMountedExample ? " Também há exemplo de montagem." : ""} A Lela confirma disponibilidade, formato e composição para a data solicitada.`,
     about,
     use,
     visualDescription: definition?.galleryText || images.map((image) => image.alt).join(" "),
     galleryTitle: definition?.galleryTitle || `Fotos do tema ${group.themeName}`,
-    galleryText: definition?.galleryText || `${imageCountSentence} As imagens cadastradas como ${group.themeName} servem como referência visual; não confirmam preço, itens incluídos ou disponibilidade para uma data.`,
+    galleryText: definition?.galleryText || `${imageCountSentence} As imagens cadastradas como ${group.themeName} servem como referência visual; valores, itens e disponibilidade são confirmados para cada data.`,
     related: (definition?.related || portfolio.catalog.filter((candidate) => candidate.slug !== group.slug && candidate.category === group.category).slice(0, 3).map((candidate) => candidate.themeName)),
     faqs: definition?.faqs || [],
     images,

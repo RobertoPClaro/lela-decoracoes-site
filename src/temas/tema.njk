@@ -13,7 +13,7 @@
   <div class="container split">
     <div class="split__visual theme-page__hero-image">
       {% set item = theme.heroImage %}
-      {% set topicMessage = "Olá, Lela! Tenho interesse na decoração " + theme.name + ". Gostaria de consultar a disponibilidade e os formatos possíveis para minha data. Posso informar a data e a cidade ou o bairro da festa." %}
+      {% set topicMessage = "Olá, Lela! Gostaria de informações sobre o tema " + theme.name + ".\n\nData da festa:\nCidade/bairro:\nFormato ou kit:" %}
       <button class="theme-page__hero-trigger" type="button" data-lightbox-trigger data-lightbox-group="{{ theme.catalogSlug }}" data-theme-name="{{ theme.name }}" data-theme-slug="{{ theme.slug }}" data-lightbox-src="{{ site.pathPrefix }}assets/images/generated/{{ item.generatedBase }}-1200.jpg" data-lightbox-alt="{{ item.alt }}" data-lightbox-caption="{{ item.caption }}" data-lightbox-whatsapp="{{ site.whatsappLink(topicMessage) }}" aria-label="Ampliar foto de {{ theme.name }}">
         {% set imageClass = "" %}{% set imageSizes = "(min-width: 900px) 42vw, 92vw" %}{% set imageLoading = "eager" %}{% set imageFetchPriority = "high" %}{% set imagePreset = "hero" %}{% include "partials/image.njk" %}
       </button>
@@ -32,7 +32,7 @@
       <h3>Ideias para a comemoração</h3>
       <p>{{ theme.use }}</p>
       <p>{{ theme.galleryText }}</p>
-      <p>Moradores de todos os bairros de <a class="text-link" href="{{ '/regioes-atendidas/joinville/' | url }}">Joinville</a> e <a class="text-link" href="{{ '/regioes-atendidas/araquari/' | url }}">Araquari</a> podem contratar o Pegue e Monte com retirada e devolução no Paranaguamirim. A disponibilidade deste tema e a possibilidade de entrega para a data e o endereço precisam ser confirmadas com a Lela.</p>
+      <p>Moradores de todos os bairros de <a class="text-link" href="{{ '/regioes-atendidas/joinville/' | url }}">Joinville</a> e <a class="text-link" href="{{ '/regioes-atendidas/araquari/' | url }}">Araquari</a> podem contratar o Pegue e Monte com retirada e devolução no Paranaguamirim, ou consultar a entrega para a data e o endereço.</p>
       <div class="button-row">
       <a class="button" href="{{ site.whatsappLink(topicMessage) }}" data-theme-context-whatsapp data-theme-name="{{ theme.name }}" data-theme-slug="{{ theme.slug }}" data-analytics-placement="theme_detail" target="_blank" rel="noopener">Consultar {{ theme.name }} <span aria-hidden="true">↗</span></a>
         <a class="text-link" href="{{ ('/portfolio/#tema-' + theme.catalogSlug) | url }}" data-preserve-regional-context>Voltar ao catálogo <span aria-hidden="true">→</span></a>
@@ -44,7 +44,7 @@
 {% if theme.images.length > 1 %}
 <section class="section section--lilac">
   <div class="container">
-    {% set eyebrow = "Galeria do tema" %}{% set heading = theme.galleryTitle %}{% set copy = "Toque em uma foto para ampliar. As imagens são referências visuais e não definem os itens de uma reserva." %}{% include "partials/section-heading.njk" %}
+    {% set eyebrow = "Galeria do tema" %}{% set heading = theme.galleryTitle %}{% set copy = "Toque em uma foto para ampliar e comparar os detalhes visuais do tema." %}{% include "partials/section-heading.njk" %}
     <div class="portfolio-grid theme-page__gallery">
       {% for item in theme.images %}
         {% if not loop.first %}{% set hideThemeLink = true %}{% set lightboxGroup = theme.catalogSlug %}{% include "partials/portfolio-card.njk" %}{% endif %}
@@ -59,7 +59,7 @@
     <article class="audience-card">
       <p class="eyebrow">Formato da decoração</p>
       <h2>Consulte como reservar este tema.</h2>
-      <p>O acervo não confirma em qual serviço cada referência está disponível. Pergunte se {{ theme.name }} pode ser reservado no Pegue e Monte ou na Mini Festa na Mesa.</p>
+      <p>Pergunte à Lela se {{ theme.name }} está disponível para a sua data no Pegue e Monte ou na Mini Festa na Mesa.</p>
       <a class="text-link" href="{{ '/pegue-e-monte/' | url }}">Entender o Pegue e Monte <span aria-hidden="true">→</span></a>
       <a class="text-link" href="{{ '/mini-festa-na-mesa/' | url }}">Conhecer a Mini Festa na Mesa <span aria-hidden="true">→</span></a>
     </article>
@@ -93,10 +93,15 @@
 <section class="section section--tight">
   <div class="container theme-faq">
     {% set eyebrow = "Perguntas sobre o tema" %}{% set heading = "Antes de confirmar a reserva." %}{% set copy = "Disponibilidade e composição são verificadas para a data consultada." %}{% set faqs = theme.faqs %}{% include "partials/section-heading.njk" %}{% include "partials/faq-list.njk" %}
-    <p class="provisional-note theme-rights-note">Nomes de personagens, clubes e marcas identificam referências visuais do acervo. Esta página não declara parceria, vínculo oficial ou licenciamento com terceiros.</p>
   </div>
 </section>
 {% endif %}
+
+<section class="section section--tight">
+  <div class="container theme-faq">
+    <p class="provisional-note theme-rights-note">Nomes de personagens, clubes e marcas identificam referências visuais do acervo. Esta página não declara parceria, vínculo oficial ou licenciamento com terceiros.</p>
+  </div>
+</section>
 
 <script type="application/json" id="locality-context-data">{{ site.localityContext | json | safe }}</script>
 {% set message = topicMessage %}{% set label = "Consultar " + theme.name %}{% include "partials/whatsapp-cta.njk" %}

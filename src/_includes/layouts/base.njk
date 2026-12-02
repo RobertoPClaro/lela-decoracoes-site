@@ -52,25 +52,25 @@
   <body class="{{ bodyClass or '' }}" data-analytics-page-type="{{ analyticsPageType }}"{% if theme is defined and theme.slug %} data-theme-slug="{{ theme.slug }}"{% endif %}{% if local is defined %} data-city-slug="{% if local.type == 'city' %}{{ local.slug }}{% else %}{{ local.citySlug }}{% endif %}"{% if local.type != 'city' %} data-locality-slug="{{ local.slug }}"{% endif %} data-service-slug="pegue-e-monte"{% elif page.url == "/pegue-e-monte/" %} data-service-slug="pegue-e-monte"{% elif page.url == "/mini-festa-na-mesa/" %} data-service-slug="mini-festa-na-mesa"{% endif %}>
     <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
     {% if site.analyticsEnabled %}{% include "partials/analytics-consent.njk" %}{% endif %}
-    {% set globalWhatsAppMessage = "Olá, Lela! Quero consultar a disponibilidade de uma decoração." %}
+    {% set globalWhatsAppMessage = "Olá, Lela! Gostaria de consultar a disponibilidade de uma decoração.\n\nData da festa:\nCidade/bairro:\nTema ou serviço:" %}
     {% if theme is defined and theme.name %}
-      {% set globalWhatsAppMessage = "Olá, Lela! Tenho interesse na decoração " + theme.name + ". Gostaria de consultar a disponibilidade e os formatos possíveis para minha data. Posso informar a data e a cidade ou o bairro da festa." %}
+      {% set globalWhatsAppMessage = "Olá, Lela! Gostaria de informações sobre o tema " + theme.name + ".\n\nData da festa:\nCidade/bairro:\nFormato ou kit:" %}
     {% elif local is defined and local.content and local.content.whatsappMessage %}
       {% set globalWhatsAppMessage = local.content.whatsappMessage %}
     {% elif page.url == "/regioes-atendidas/" %}
-      {% set globalWhatsAppMessage = "Olá, Lela! Quero consultar o Pegue e Monte para minha festa. Posso informar a cidade, o bairro, a data e o tema para confirmar retirada ou eventual entrega." %}
+      {% set globalWhatsAppMessage = "Olá, Lela! Gostaria de consultar o Pegue e Monte para minha festa.\n\nCidade/bairro:\nData da festa:\nTema:\nRetirada no Paranaguamirim ou consulta de entrega:" %}
     {% elif page.url == "/pegue-e-monte/" %}
-      {% set globalWhatsAppMessage = "Olá, Lela! Quero consultar um kit Pegue e Monte. Posso informar a data, o tema e a cidade ou o bairro da festa." %}
+      {% set globalWhatsAppMessage = "Olá, Lela! Gostaria de informações sobre um kit Pegue e Monte.\n\nData da festa:\nCidade/bairro:\nTema:\nKit de interesse:" %}
     {% elif page.url == "/mini-festa-na-mesa/" %}
-      {% set globalWhatsAppMessage = "Olá, Lela! Tenho interesse na Mini Festa na Mesa. Posso informar a data, o tema e a cidade ou o bairro para consultar proposta e logística." %}
+      {% set globalWhatsAppMessage = "Olá, Lela! Gostaria de informações sobre a Mini Festa na Mesa.\n\nData da festa:\nCidade/bairro:\nTema ou ocasião:" %}
     {% elif page.url == "/festas-infantis/" %}
-      {% set globalWhatsAppMessage = "Olá, Lela! Quero consultar uma decoração infantil. Posso informar o tema, a data e a cidade ou o bairro da festa." %}
+      {% set globalWhatsAppMessage = "Olá, Lela! Gostaria de consultar uma decoração infantil.\n\nTema:\nData da festa:\nCidade/bairro:\nFormato ou kit:" %}
     {% elif page.url == "/cha-de-bebe/" %}
-      {% set globalWhatsAppMessage = "Olá, Lela! Quero consultar uma decoração para chá de bebê. Posso informar a data e a cidade ou o bairro da festa." %}
+      {% set globalWhatsAppMessage = "Olá, Lela! Gostaria de consultar uma decoração para chá de bebê.\n\nData da festa:\nCidade/bairro:\nTema ou paleta:" %}
     {% elif page.url == "/cha-revelacao/" %}
-      {% set globalWhatsAppMessage = "Olá, Lela! Quero planejar uma decoração para chá revelação. Posso informar a data e a cidade ou o bairro da festa." %}
+      {% set globalWhatsAppMessage = "Olá, Lela! Gostaria de planejar uma decoração para chá revelação.\n\nData da festa:\nCidade/bairro:\nPreferência (neutro/cores):" %}
     {% elif page.url == "/portfolio/" or page.url == "/temas/" %}
-      {% set globalWhatsAppMessage = "Olá, Lela! Vi as decorações no catálogo do site e quero consultar disponibilidade de um tema para minha data." %}
+      {% set globalWhatsAppMessage = "Olá, Lela! Vi as referências no catálogo e gostaria de consultar disponibilidade.\n\nTema:\nData da festa:\nCidade/bairro:" %}
     {% endif %}
     {% include "partials/header.njk" %}
     <main id="main-content">

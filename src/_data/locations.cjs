@@ -205,7 +205,7 @@ const cities = [
       },
       schemaServiceName: "Pegue e Monte com retirada para moradores de Joinville",
       schemaServiceDescription: "Pegue e Monte com retirada e devolução no ponto do Paranaguamirim para moradores de Joinville. Consulte a disponibilidade do tema e a possibilidade de entrega para a data e o endereço.",
-      whatsappMessage: "Olá, Lela! Quero consultar o Pegue e Monte em Joinville. Posso informar o bairro, a data e o tema da festa. Se preferir entrega, gostaria de consultar a disponibilidade para o endereço do evento.",
+      whatsappMessage: "Olá, Lela! Gostaria de consultar o Pegue e Monte em Joinville.\n\nBairro:\nData da festa:\nTema:\nKit de interesse:\nRetirada no Paranaguamirim ou consulta de entrega:",
       whatsappLabel: "Consultar atendimento em Joinville",
       faqs: faqData.regionalFor({ type: "city", name: "Joinville" })
     }
@@ -242,7 +242,7 @@ const cities = [
       description: "Decoração de festas e Pegue e Monte para moradores de Araquari, com retirada próxima no Paranaguamirim (Joinville) e consulta de entrega. Veja temas e reserve.",
       eyebrow: "Araquari · Santa Catarina",
       h1: "Pegue e Monte e decoração em Araquari",
-      intro: `Moradores de todos os bairros de Araquari podem contratar o Pegue e Monte. ${commercial.copy.pickupOption} Explore os temas e consulte a data desejada.`,
+      intro: `Moradores de todos os bairros de Araquari podem contratar o Pegue e Monte, incluindo Centro, Itinga, Porto Grande, Corveta e região do Itapocu. ${commercial.copy.pickupOption} Explore os temas e consulte a data desejada.`,
       detailTitle: "Logística para festas em Araquari",
       detailText: `${commercial.services.pegueEMonte.pickup.scheduling} ${commercial.copy.deliveryConditions} A lista abaixo reúne referências geográficas citadas em fontes públicas; pode estar incompleta e distingue bairros, localidades e o distrito de Itapocu.`,
       pickupNeighborhoodPath: null,
@@ -256,7 +256,7 @@ const cities = [
       },
       schemaServiceName: "Pegue e Monte com retirada para moradores de Araquari",
       schemaServiceDescription: "Pegue e Monte para moradores de Araquari, com retirada e devolução no ponto do Paranaguamirim, em Joinville. Entrega depende de disponibilidade para a data e o endereço.",
-      whatsappMessage: "Olá, Lela! Quero consultar o Pegue e Monte em Araquari. Posso informar o bairro, a data e o tema da festa. Também gostaria de consultar se há entrega disponível para o endereço do evento.",
+      whatsappMessage: "Olá, Lela! Gostaria de consultar o Pegue e Monte em Araquari.\n\nBairro:\nData da festa:\nTema:\nKit de interesse:\nRetirada no Paranaguamirim ou consulta de entrega:",
       whatsappLabel: "Consultar atendimento em Araquari",
       faqs: faqData.regionalFor({ type: "city", name: "Araquari" })
     }
@@ -321,7 +321,7 @@ const neighborhoods = [
     pickupLabel: "Ver o ponto de retirada no Paranaguamirim",
     schemaServiceName: null,
     schemaServiceDescription: null,
-    whatsappMessage: `Olá, Lela! Moro ${placePhrase} e quero consultar o Pegue e Monte. Posso informar a data e o tema da festa. Vou retirar e devolver o kit no Paranaguamirim; também gostaria de consultar a possibilidade de entrega para o endereço do evento.`,
+    whatsappMessage: `Olá, Lela! Gostaria de consultar o Pegue e Monte para uma festa ${placePhrase}.\n\nData da festa:\nTema:\nKit de interesse:\nRetirada no Paranaguamirim ou consulta de entrega:`,
     whatsappLabel: `Consultar Pegue e Monte em ${entry.name}`,
     faqs: faqData.regionalFor({ type: placeKind, name: entry.name, city: city.name })
   };
@@ -414,7 +414,7 @@ pickupNeighborhood.content = {
   ],
   schemaServiceName: null,
   schemaServiceDescription: null,
-  whatsappMessage: "Olá, Lela! Quero consultar o Pegue e Monte com retirada e devolução no Paranaguamirim. Posso informar a data e o tema para verificar a disponibilidade.",
+  whatsappMessage: "Olá, Lela! Gostaria de consultar o Pegue e Monte com retirada e devolução no Paranaguamirim.\n\nData da festa:\nTema:\nKit de interesse:",
   whatsappLabel: "Consultar retirada no Paranaguamirim",
   faqs: faqData.regionalFor(pickupNeighborhood)
 };
